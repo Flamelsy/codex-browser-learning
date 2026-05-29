@@ -1,0 +1,1173 @@
+{
+  "login_url": "https://product.lexuelekao.com/panel",
+  "home": {
+    "module": "首页/默认",
+    "url": "https://product.lexuelekao.com/panel",
+    "title": "乐学乐考智能在线学习平台",
+    "body": "乐学乐考智能在线学习平台\n试用版\n参加考试\n历史考试\n考试管理\n题库管理\n部门/类别\n用户管理\n操作日志\n系统设置\n历史归档\n江西猎才网络科技有限公司\n试用版\n到期: 2026/5/15\n意见反馈\n退出登录\n参加考试\n查看可参加的考试列表\n帮助文档\n当前时间:2026/5/12 10:32:17\n刘\n当前系统为Beta公测版\n各位用户您好，当前系统为Beta公测版，功能正在快速补充中，如果有发现数据遗失或者其他问题请联系商务经理进行处理\n参加考试\n请输入考试编号，进入考试。\n考试编号\n进入考试",
+    "buttons": [
+      {
+        "text": "参加考试",
+        "tag": "button",
+        "href": "",
+        "type": "submit"
+      },
+      {
+        "text": "历史考试",
+        "tag": "button",
+        "href": "",
+        "type": "submit"
+      },
+      {
+        "text": "考试管理",
+        "tag": "button",
+        "href": "",
+        "type": "submit"
+      },
+      {
+        "text": "题库管理",
+        "tag": "button",
+        "href": "",
+        "type": "submit"
+      },
+      {
+        "text": "部门/类别",
+        "tag": "button",
+        "href": "",
+        "type": "submit"
+      },
+      {
+        "text": "用户管理",
+        "tag": "button",
+        "href": "",
+        "type": "submit"
+      },
+      {
+        "text": "操作日志",
+        "tag": "button",
+        "href": "",
+        "type": "submit"
+      },
+      {
+        "text": "系统设置",
+        "tag": "button",
+        "href": "",
+        "type": "submit"
+      },
+      {
+        "text": "历史归档",
+        "tag": "button",
+        "href": "",
+        "type": "submit"
+      },
+      {
+        "text": "意见反馈",
+        "tag": "a",
+        "href": "https://work.weixin.qq.com/kfid/kfce90460c738947fcb",
+        "type": ""
+      },
+      {
+        "text": "退出登录",
+        "tag": "button",
+        "href": "",
+        "type": "submit"
+      },
+      {
+        "text": "帮助文档",
+        "tag": "a",
+        "href": "https://doc.lexuelekao.com/zhinan.html",
+        "type": ""
+      },
+      {
+        "text": "",
+        "tag": "button",
+        "href": "",
+        "type": "submit"
+      },
+      {
+        "text": "进入考试",
+        "tag": "button",
+        "href": "",
+        "type": "submit"
+      }
+    ],
+    "fields": [
+      {
+        "tag": "input",
+        "type": "text",
+        "placeholder": "例如：FY-XXXX-202512120XXX",
+        "value": ""
+      }
+    ],
+    "tables": []
+  },
+  "modules": [
+    {
+      "module": "参加考试",
+      "url": "https://product.lexuelekao.com/panel",
+      "title": "乐学乐考智能在线学习平台",
+      "body": "乐学乐考智能在线学习平台\n试用版\n参加考试\n历史考试\n考试管理\n题库管理\n部门/类别\n用户管理\n操作日志\n系统设置\n历史归档\n江西猎才网络科技有限公司\n试用版\n到期: 2026/5/15\n意见反馈\n退出登录\n参加考试\n查看可参加的考试列表\n帮助文档\n当前时间:2026/5/12 10:32:25\n刘\n当前系统为Beta公测版\n各位用户您好，当前系统为Beta公测版，功能正在快速补充中，如果有发现数据遗失或者其他问题请联系商务经理进行处理\n参加考试\n请输入考试编号，进入考试。\n考试编号\n进入考试",
+      "buttons": [
+        {
+          "text": "参加考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "考试管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "题库管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "部门/类别",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "用户管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "操作日志",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "系统设置",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史归档",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "意见反馈",
+          "tag": "a",
+          "href": "https://work.weixin.qq.com/kfid/kfce90460c738947fcb",
+          "type": ""
+        },
+        {
+          "text": "退出登录",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "帮助文档",
+          "tag": "a",
+          "href": "https://doc.lexuelekao.com/zhinan.html",
+          "type": ""
+        },
+        {
+          "text": "",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "进入考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "input",
+          "type": "text",
+          "placeholder": "例如：FY-XXXX-202512120XXX",
+          "value": ""
+        }
+      ],
+      "tables": [],
+      "click_ok": true
+    },
+    {
+      "module": "历史考试",
+      "url": "https://product.lexuelekao.com/panel",
+      "title": "乐学乐考智能在线学习平台",
+      "body": "乐学乐考智能在线学习平台\n试用版\n参加考试\n历史考试\n考试管理\n题库管理\n部门/类别\n用户管理\n操作日志\n系统设置\n历史归档\n江西猎才网络科技有限公司\n试用版\n到期: 2026/5/15\n意见反馈\n退出登录\n历史考试\n查看历史考试记录与成绩\n帮助文档\n当前时间:2026/5/12 10:32:33\n刘\n当前系统为Beta公测版\n各位用户您好，当前系统为Beta公测版，功能正在快速补充中，如果有发现数据遗失或者其他问题请联系商务经理进行处理\n历史考试\n展示当前账户在本系统中的历史考试记录。\n暂无历史考试记录。",
+      "buttons": [
+        {
+          "text": "参加考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "考试管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "题库管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "部门/类别",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "用户管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "操作日志",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "系统设置",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史归档",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "意见反馈",
+          "tag": "a",
+          "href": "https://work.weixin.qq.com/kfid/kfce90460c738947fcb",
+          "type": ""
+        },
+        {
+          "text": "退出登录",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "帮助文档",
+          "tag": "a",
+          "href": "https://doc.lexuelekao.com/zhinan.html",
+          "type": ""
+        },
+        {
+          "text": "",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        }
+      ],
+      "fields": [],
+      "tables": [],
+      "click_ok": true
+    },
+    {
+      "module": "考试管理",
+      "url": "https://product.lexuelekao.com/panel",
+      "title": "乐学乐考智能在线学习平台",
+      "body": "乐学乐考智能在线学习平台\n试用版\n参加考试\n历史考试\n考试管理\n题库管理\n部门/类别\n用户管理\n操作日志\n系统设置\n历史归档\n江西猎才网络科技有限公司\n试用版\n到期: 2026/5/15\n意见反馈\n退出登录\n考试管理\n创建、编辑、管理考试\n帮助文档\n当前时间:2026/5/12 10:32:41\n刘\n当前系统为Beta公测版\n各位用户您好，当前系统为Beta公测版，功能正在快速补充中，如果有发现数据遗失或者其他问题请联系商务经理进行处理\n考试列表\n创建考试\n暂无考试，点击上方「创建考试」按钮开始。",
+      "buttons": [
+        {
+          "text": "参加考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "考试管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "题库管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "部门/类别",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "用户管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "操作日志",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "系统设置",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史归档",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "意见反馈",
+          "tag": "a",
+          "href": "https://work.weixin.qq.com/kfid/kfce90460c738947fcb",
+          "type": ""
+        },
+        {
+          "text": "退出登录",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "帮助文档",
+          "tag": "a",
+          "href": "https://doc.lexuelekao.com/zhinan.html",
+          "type": ""
+        },
+        {
+          "text": "",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "创建考试",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        }
+      ],
+      "fields": [],
+      "tables": [],
+      "click_ok": true
+    },
+    {
+      "module": "题库管理",
+      "url": "https://product.lexuelekao.com/panel",
+      "title": "乐学乐考智能在线学习平台",
+      "body": "乐学乐考智能在线学习平台\n试用版\n参加考试\n历史考试\n考试管理\n题库管理\n部门/类别\n用户管理\n操作日志\n系统设置\n历史归档\n江西猎才网络科技有限公司\n试用版\n到期: 2026/5/15\n意见反馈\n退出登录\n题库管理\n管理题库与试题内容\n帮助文档\n当前时间:2026/5/12 10:32:49\n刘\n当前系统为Beta公测版\n各位用户您好，当前系统为Beta公测版，功能正在快速补充中，如果有发现数据遗失或者其他问题请联系商务经理进行处理\n部门\n未选择\n全部\n类别\n未选择\n全部\n题型\n未选择\n单选题\n多选题\n判断题\n复合题（多问多选）\n关键词\n筛选\n导入题库\n新增题目\nAI 出题\n批量设置分数\n批量删除\n请选择部门、类别、题型，或输入关键词后再查看题库题目。\n可通过上方「添加题目」按钮手动添加，或「导入题库」批量导入 Excel。\n共 0 题 · 总分 0 分 · 当前第 1/1 页\n上一页\n20 / 页\n50 / 页\n100 / 页\n下一页",
+      "buttons": [
+        {
+          "text": "参加考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "考试管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "题库管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "部门/类别",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "用户管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "操作日志",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "系统设置",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史归档",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "意见反馈",
+          "tag": "a",
+          "href": "https://work.weixin.qq.com/kfid/kfce90460c738947fcb",
+          "type": ""
+        },
+        {
+          "text": "退出登录",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "帮助文档",
+          "tag": "a",
+          "href": "https://doc.lexuelekao.com/zhinan.html",
+          "type": ""
+        },
+        {
+          "text": "",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "筛选",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "导入题库",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "新增题目",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "AI 出题",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "批量设置分数",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "批量删除",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "上一页",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "下一页",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "select",
+          "type": "select-one",
+          "placeholder": "",
+          "value": ""
+        },
+        {
+          "tag": "select",
+          "type": "select-one",
+          "placeholder": "",
+          "value": ""
+        },
+        {
+          "tag": "select",
+          "type": "select-one",
+          "placeholder": "",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "placeholder": "按题干模糊搜索",
+          "value": ""
+        },
+        {
+          "tag": "select",
+          "type": "select-one",
+          "placeholder": "",
+          "value": "20"
+        }
+      ],
+      "tables": [],
+      "click_ok": true
+    },
+    {
+      "module": "部门/类别",
+      "url": "https://product.lexuelekao.com/panel",
+      "title": "乐学乐考智能在线学习平台",
+      "body": "乐学乐考智能在线学习平台\n试用版\n参加考试\n历史考试\n考试管理\n题库管理\n部门/类别\n用户管理\n操作日志\n系统设置\n历史归档\n江西猎才网络科技有限公司\n试用版\n到期: 2026/5/15\n意见反馈\n退出登录\n部门/类别\n管理部门、分类等元数据\n帮助文档\n当前时间:2026/5/12 10:32:58\n刘\n当前系统为Beta公测版\n各位用户您好，当前系统为Beta公测版，功能正在快速补充中，如果有发现数据遗失或者其他问题请联系商务经理进行处理\n部门 / 类别管理\n在这里维护题库的部门和类别（支持父级 / 子级）。题库和考试配置中的下拉框会自动使用这里的设置。\n当前部门结构\n+ 新增部门\n当前类别结构\n+ 新增类别",
+      "buttons": [
+        {
+          "text": "参加考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "考试管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "题库管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "部门/类别",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "用户管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "操作日志",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "系统设置",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史归档",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "意见反馈",
+          "tag": "a",
+          "href": "https://work.weixin.qq.com/kfid/kfce90460c738947fcb",
+          "type": ""
+        },
+        {
+          "text": "退出登录",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "帮助文档",
+          "tag": "a",
+          "href": "https://doc.lexuelekao.com/zhinan.html",
+          "type": ""
+        },
+        {
+          "text": "",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "+ 新增部门",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "+ 新增类别",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        }
+      ],
+      "fields": [],
+      "tables": [],
+      "click_ok": true
+    },
+    {
+      "module": "用户管理",
+      "url": "https://product.lexuelekao.com/panel",
+      "title": "乐学乐考智能在线学习平台",
+      "body": "乐学乐考智能在线学习平台\n试用版\n参加考试\n历史考试\n考试管理\n题库管理\n部门/类别\n用户管理\n操作日志\n系统设置\n历史归档\n江西猎才网络科技有限公司\n试用版\n到期: 2026/5/15\n意见反馈\n退出登录\n用户管理\n管理平台用户与权限\n帮助文档\n当前时间:2026/5/12 10:33:07\n刘\n当前系统为Beta公测版\n各位用户您好，当前系统为Beta公测版，功能正在快速补充中，如果有发现数据遗失或者其他问题请联系商务经理进行处理\n用户管理\n新增用户\n序号 用户名 角色 手机号 企微 操作\n1 刘 超级管理员 15997801216 未绑定 编辑 绑定 删除",
+      "buttons": [
+        {
+          "text": "参加考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "考试管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "题库管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "部门/类别",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "用户管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "操作日志",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "系统设置",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史归档",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "意见反馈",
+          "tag": "a",
+          "href": "https://work.weixin.qq.com/kfid/kfce90460c738947fcb",
+          "type": ""
+        },
+        {
+          "text": "退出登录",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "帮助文档",
+          "tag": "a",
+          "href": "https://doc.lexuelekao.com/zhinan.html",
+          "type": ""
+        },
+        {
+          "text": "",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "新增用户",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "编辑",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "绑定",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "删除",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        }
+      ],
+      "fields": [],
+      "tables": [
+        "序号 用户名 角色 手机号 企微 操作 1 刘 超级管理员 15997801216 未绑定 编辑 绑定 删除"
+      ],
+      "click_ok": true
+    },
+    {
+      "module": "操作日志",
+      "url": "https://product.lexuelekao.com/panel",
+      "title": "乐学乐考智能在线学习平台",
+      "body": "乐学乐考智能在线学习平台\n试用版\n参加考试\n历史考试\n考试管理\n题库管理\n部门/类别\n用户管理\n操作日志\n系统设置\n历史归档\n江西猎才网络科技有限公司\n试用版\n到期: 2026/5/15\n意见反馈\n退出登录\n操作日志\n查看系统操作日志\n帮助文档\n当前时间:2026/5/12 10:33:16\n刘\n当前系统为Beta公测版\n各位用户您好，当前系统为Beta公测版，功能正在快速补充中，如果有发现数据遗失或者其他问题请联系商务经理进行处理\n操作日志\n记录后台管理员的关键操作，可按模块筛选。题库题目的新增 / 修改 / 删除会记录较为详细的变更信息，便于溯源。\n开始日期\n结束日期\n操作人\n模块\n全部模块\n题库管理\n考试管理\n系统设置\n登录事件\n用户管理\n历史归档\n动作\n全部动作\n登录\n关键词\n时间排序\n倒序（最新在上方）\n正序（最早在上方）\n刷新\n时间 操作人 模块 动作 描述 详情\n2026-05-12 10:32:08 刘 登录事件 登录\n用户 刘 通过手机号 15997801216 登录系统\n查看\n2026-05-12 10:29:02 刘 登录事件 登录\n用户 刘 通过手机号 15997801216 登录系统\n查看\n2026-05-12 09:56:49 刘 登录事件 登录\n用户 刘 通过手机号 15997801216 登录系统\n查看\n2026-05-12 09:48:09 刘 登录事件 登录\n用户 刘 通过手机号 15997801216 登录系统\n查看\n共 4 条 · 每页 20 条 · 第 1/1 页\n上一页\n20 / 页\n50 / 页\n100 / 页\n下一页",
+      "buttons": [
+        {
+          "text": "参加考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "考试管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "题库管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "部门/类别",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "用户管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "操作日志",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "系统设置",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史归档",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "意见反馈",
+          "tag": "a",
+          "href": "https://work.weixin.qq.com/kfid/kfce90460c738947fcb",
+          "type": ""
+        },
+        {
+          "text": "退出登录",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "帮助文档",
+          "tag": "a",
+          "href": "https://doc.lexuelekao.com/zhinan.html",
+          "type": ""
+        },
+        {
+          "text": "",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "刷新",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "查看",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "查看",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "查看",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "查看",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "上一页",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "下一页",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "input",
+          "type": "date",
+          "placeholder": "",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "date",
+          "placeholder": "",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "placeholder": "请输入操作人",
+          "value": ""
+        },
+        {
+          "tag": "select",
+          "type": "select-one",
+          "placeholder": "",
+          "value": ""
+        },
+        {
+          "tag": "select",
+          "type": "select-one",
+          "placeholder": "",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "placeholder": "请输入关键词",
+          "value": ""
+        },
+        {
+          "tag": "select",
+          "type": "select-one",
+          "placeholder": "",
+          "value": "desc"
+        },
+        {
+          "tag": "select",
+          "type": "select-one",
+          "placeholder": "",
+          "value": "20"
+        }
+      ],
+      "tables": [
+        "时间 操作人 模块 动作 描述 详情 2026-05-12 10:32:08 刘 登录事件 登录 用户 刘 通过手机号 15997801216 登录系统 查看 2026-05-12 10:29:02 刘 登录事件 登录 用户 刘 通过手机号 15997801216 登录系统 查看 2026-05-12 09:56:49 刘 登录事件 登录 用户 刘 通过手机号 15997801216 登录系统 查看 2026-05-12 09:48:09 刘 登录事件 登录 用户 刘 通过手机号 15997801216 登录系统 查看"
+      ],
+      "click_ok": true
+    },
+    {
+      "module": "系统设置",
+      "url": "https://product.lexuelekao.com/panel",
+      "title": "乐学乐考智能在线学习平台",
+      "body": "乐学乐考智能在线学习平台\n试用版\n参加考试\n历史考试\n考试管理\n题库管理\n部门/类别\n用户管理\n操作日志\n系统设置\n历史归档\n江西猎才网络科技有限公司\n试用版\n到期: 2026/5/15\n意见反馈\n退出登录\n系统设置\n配置系统参数与显示\n帮助文档\n当前时间:2026/5/12 10:33:25\n刘\n当前系统为Beta公测版\n各位用户您好，当前系统为Beta公测版，功能正在快速补充中，如果有发现数据遗失或者其他问题请联系商务经理进行处理\n套餐信息\n企业名称\n江西猎才网络科技有限公司\n当前套餐\n试用版\n到期时间\n2026/5/15\n套餐 Tokens 用量\n已使用 0 / 1百万\n水印设置\n考试 / 后台水印\n已关闭\n启用后，考生端与后台界面会叠加「姓名」水印，提升安全性。\nAI错题纠错\nAI错题解析\n已关闭\n启用后，在归档模块查看考生试卷时，答错的题目将自动使用AI分析错误原因并给出正确答案解析。\n三方登录\n企业微信\n未配置\n配置企业微信\n配置企业微信后，考生可通过企业微信扫码登录参加考试，管理员也可通过企微登录后台。\n支付设置\n微信支付\n未配置\n配置支付\n配置微信支付后，可为考试设置达标红包奖励功能。",
+      "buttons": [
+        {
+          "text": "参加考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "考试管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "题库管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "部门/类别",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "用户管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "操作日志",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "系统设置",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史归档",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "意见反馈",
+          "tag": "a",
+          "href": "https://work.weixin.qq.com/kfid/kfce90460c738947fcb",
+          "type": ""
+        },
+        {
+          "text": "退出登录",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "帮助文档",
+          "tag": "a",
+          "href": "https://doc.lexuelekao.com/zhinan.html",
+          "type": ""
+        },
+        {
+          "text": "",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "配置企业微信",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        },
+        {
+          "text": "配置支付",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        }
+      ],
+      "fields": [],
+      "tables": [],
+      "click_ok": true
+    },
+    {
+      "module": "历史归档",
+      "url": "https://product.lexuelekao.com/panel",
+      "title": "乐学乐考智能在线学习平台",
+      "body": "乐学乐考智能在线学习平台\n试用版\n参加考试\n历史考试\n考试管理\n题库管理\n部门/类别\n用户管理\n操作日志\n系统设置\n历史归档\n江西猎才网络科技有限公司\n试用版\n到期: 2026/5/15\n意见反馈\n退出登录\n历史归档\n查看归档的历史数据\n帮助文档\n当前时间:2026/5/12 10:33:34\n刘\n当前系统为Beta公测版\n各位用户您好，当前系统为Beta公测版，功能正在快速补充中，如果有发现数据遗失或者其他问题请联系商务经理进行处理\n历史归档考试\n部门\n未选择\n全部\n类别\n未选择\n全部\n关键词\n清空筛选\n暂无归档考试记录",
+      "buttons": [
+        {
+          "text": "参加考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史考试",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "考试管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "题库管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "部门/类别",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "用户管理",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "操作日志",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "系统设置",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "历史归档",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "意见反馈",
+          "tag": "a",
+          "href": "https://work.weixin.qq.com/kfid/kfce90460c738947fcb",
+          "type": ""
+        },
+        {
+          "text": "退出登录",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "帮助文档",
+          "tag": "a",
+          "href": "https://doc.lexuelekao.com/zhinan.html",
+          "type": ""
+        },
+        {
+          "text": "",
+          "tag": "button",
+          "href": "",
+          "type": "submit"
+        },
+        {
+          "text": "清空筛选",
+          "tag": "button",
+          "href": "",
+          "type": "button"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "select",
+          "type": "select-one",
+          "placeholder": "",
+          "value": ""
+        },
+        {
+          "tag": "select",
+          "type": "select-one",
+          "placeholder": "",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "placeholder": "按考试编号 / 名称搜索",
+          "value": ""
+        }
+      ],
+      "tables": [],
+      "click_ok": true
+    }
+  ]
+}
